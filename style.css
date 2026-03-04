@@ -1,0 +1,14 @@
+body {
+    background: linear-gradient(to right, #6eadb6, #ACB6E5);
+}
+
+.card {
+    border-radius: 15px;
+}
+
+#resultBox {
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    font-weight: bold;
+}
